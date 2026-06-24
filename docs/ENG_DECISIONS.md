@@ -338,3 +338,272 @@ LLM
 Only 4-6 high-level tools.
 
 Not 200 tiny functions.
+======================================================================================================================
+
+RAG
+
+
+🚀 Now we build.
+My recommendation
+
+Don't use a vector database yet.
+
+Use this progression:
+
+Sprint 1
+docs/
+
+↓
+
+Read files
+
+↓
+
+Chunk
+
+↓
+
+Store in Python list
+
+↓
+
+Embedding
+
+↓
+
+Cosine similarity
+
+↓
+
+LLM
+
+You'll understand every step.
+
+Sprint 2
+
+Replace Python list with:
+
+ChromaDB ✅
+
+or
+
+FAISS ✅
+
+Nothing else changes.
+
+Sprint 3
+
+Replace local embedding model with production embeddings.
+
+Learning roadmap
+Day 1
+
+✅ Load documents
+
+Day 2
+
+✅ Chunk documents
+
+Day 3
+
+✅ Generate embeddings
+
+Day 4
+
+✅ Similarity search
+
+Day 5
+
+✅ Build RAG service
+
+Day 6
+
+✅ Integrate with planner
+
+Day 7
+
+✅ Replace local store with ChromaDB
+
+Phase 1 - Mini RAG (No Vector DB)
+
+We'll build everything ourselves.
+
+docs/
+
+↓
+
+loader.py
+
+↓
+
+chunker.py
+
+↓
+
+embedder.py
+
+↓
+
+retriever.py
+
+↓
+
+rag_service.py
+
+↓
+
+LLM
+
+
+----------------------------------------------------------------------------------------------
+
+After this sprint
+
+Your roadmap becomes:
+
+✅ Basic Chat
+
+✅ Tool Calling
+
+✅ Multi Tool Calling
+
+✅ Mini RAG
+
+✅ Production RAG (ChromaDB)
+
+🔜 Integrate RAG into Planner
+
+🔜 AI Agent
+
+🔜 MCP
+
+-----------------------------------------------------------------------------------------------------
+
+ai-backend/
+
+clients/
+    llm_client.py
+    embed_client.py
+
+docs/
+    CrashLoopBackOff.txt
+    LokiStorageFull.txt
+    PrometheusDown.txt
+
+rag/
+    chroma_store.py
+      Only responsibility:
+        Connect to ChromaDB
+        Create/Get collection
+
+    retriever.py
+        Generate query embedding
+        Search ChromaDB
+        Return top chunks
+    rag_service.py
+        Build context from retrieved chunks
+    index_documents.py
+        new docs are added docs are updated
+
+services/
+    chat_service.py
+    planner.py
+    tool_executor.py
+
+tools/
+    kubernetes_tool.py
+
+=============================================================================================================================================
+
+**MCP**
+
+Learning roadmap
+
+We'll build this exactly like before.
+
+Sprint 1
+
+What is MCP?
+
+✅ Today
+
+Sprint 2
+
+Build simple MCP Server
+
+Sprint 3
+
+Register one tool
+
+Sprint 4
+
+Create MCP Client
+
+Sprint 5
+
+Connect LLM to MCP
+
+Sprint 6
+
+Expose Kubernetes + RAG over MCP
+
+Sprint 7
+
+Connect PlatformCopilot to MCP
+
+==============================================================================================================================
+
+Don't jump to another concept immediately.
+
+Take 15–20 minutes and appreciate what you've built:
+
+An AI backend
+A planner
+An MCP client
+An MCP server
+A Kubernetes integration
+An LLM generating natural responses
+
+------------------------------------------------------------------------------------
+
+What did you learn?
+
+AI
+
+✅ Prompt Engineering
+
+✅ Tool Calling
+
+✅ Multi Tool Calling
+
+✅ RAG
+
+✅ Agent Basics
+
+
+MCP
+
+
+✅ MCP Server
+
+✅ MCP Client
+
+✅ stdio transport
+
+✅ Tool Registration
+
+✅ Tool Discovery
+
+✅ Tool Execution
+
+
+Platform Engineering
+
+
+✅ Kubernetes API
+
+✅ FastAPI
+
+✅ Async Programming
+
+✅ LLM Integration

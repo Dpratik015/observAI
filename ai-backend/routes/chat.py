@@ -11,7 +11,7 @@ async def chat_endpoint(request: Request):
 
     question = body.get("question")
 
-    answer = chat(question)
+    answer = await chat(question)
 
     return {
         "answer": answer

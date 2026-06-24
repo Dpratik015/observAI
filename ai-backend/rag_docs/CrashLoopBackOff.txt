@@ -1,0 +1,13 @@
+CrashLoopBackOff occurs when a container repeatedly crashes.
+
+Troubleshooting Steps:
+
+1. Check pod logs.
+
+2. Check image name.
+
+3. Check liveness probe.
+
+4. Check environment variables.
+
+5. Restart deployment after fixing issue.

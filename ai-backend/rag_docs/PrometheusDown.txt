@@ -1,0 +1,13 @@
+PrometheusDOwn indicates prometheus has stopped running.
+
+Troubleshooting steps:
+
+1. Check prometheus pods.
+
+2. Check liveness probe.
+
+3. Check environment variables.
+
+4. Confirm Port and Data source connectivity.
+
+4. Restart deployment after fixing issue.

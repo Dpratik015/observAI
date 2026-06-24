@@ -1,0 +1,21 @@
+Title: Loki Storage Full
+
+Description:
+
+Loki storage is full and cannot accept new log chunks.
+
+Troubleshooting Steps:
+
+1. Check Loki pods.
+
+2. Check PVC usage.
+
+3. Verify compactor status.
+
+4. Check object storage connectivity.
+
+5. Verify Loki health metrics.
+
+6. Expand storage if required.
+
+7. Restart StatefulSet after resolving the issue.
